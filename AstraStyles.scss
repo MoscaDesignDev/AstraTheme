@@ -5,56 +5,58 @@
 
 /* ─── Fonts (Adobe kit isy3efv) ───────────────────────────── */
 $font-title: "ivypresto-headline", Georgia, serif;
-$font-body:  "neue-haas-grotesk-text", "Helvetica Neue", Arial, sans-serif;
-$font-ui:    "neue-haas-grotesk-display", "Helvetica Neue", Arial, sans-serif;
+$font-body: "neue-haas-grotesk-text", "Helvetica Neue", Arial, sans-serif;
+$font-ui: "neue-haas-grotesk-display", "Helvetica Neue", Arial, sans-serif;
 
-$fw-light:   300;
+$fw-light: 300;
 $fw-regular: 400;
-$fw-medium:  500;
-$fw-bold:    700;
+$fw-medium: 500;
+$fw-bold: 700;
 
-$gold:      #df9f12;
-$black:     #000000;
+$gold: #df9f12;
+$black: #000000;
 $dark-blue: #0f095f;
 $white: #dddddd;
 
 :root {
   --font-title: #{$font-title};
-  --font-body:  #{$font-body};
-  --font-ui:    #{$font-ui};
-  --gold:       #{$gold};
-  --black:      #{$black};
-  --dark-blue:  #{$dark-blue};
-  --white:      #{$white}
+  --font-body: #{$font-body};
+  --font-ui: #{$font-ui};
+  --gold: #{$gold};
+  --black: #{$black};
+  --dark-blue: #{$dark-blue};
+  --white: #{$white};
 }
 
 $fonts: (
   title: var(--font-title),
-  body:  var(--font-body),
-  ui:    var(--font-ui),
+  body: var(--font-body),
+  ui: var(--font-ui),
 );
 
 $bp: (
   xxl: 1600px,
-  xl:  1440px,
-  lg:  1200px,
-  tab: 921px,   // Astra tablet
-  md:  768px,
-  mob: 544px,   // Astra mobile
-  sm:  375px,
+  xl: 1440px,
+  lg: 1200px,
+  tab: 921px,
+  // Astra tablet
+  md: 768px,
+  mob: 544px,
+  // Astra mobile
+  sm: 375px,
 );
-
-
 
 @mixin font($family, $weight: null, $size: null, $lh: null) {
   font-family: map.get($fonts, $family);
   font-weight: $weight;
-  font-size:   $size;
+  font-size: $size;
   line-height: $lh;
 }
 
 @mixin bp($key) {
-  @media (max-width: map-get($bp, $key)) { @content; }
+  @media (max-width: map-get($bp, $key)) {
+    @content;
+  }
 }
 
 /* ─── Base ────────────────────────────────────────────────── */
@@ -64,10 +66,16 @@ body {
   line-height: 1.6;
 }
 
-strong, b { font-weight: $fw-bold; }
+strong,
+b {
+  font-weight: $fw-bold;
+}
 
 /* ─── Titles ──────────────────────────────────────────────── */
-h1, h2, h3, h4,
+h1,
+h2,
+h3,
+h4,
 .entry-title,
 .product_title,
 .woocommerce-loop-product__title {
@@ -78,10 +86,12 @@ h1, h2, h3, h4,
 }
 
 /* ─── UI / Display ────────────────────────────────────────── */
-h5, h6,
+h5,
+h6,
 .ast-builder-menu-1 a,
 .main-header-menu a,
-.button, button,
+.button,
+button,
 .ast-custom-button {
   font-family: var(--font-ui);
   font-weight: $fw-medium;
@@ -89,18 +99,30 @@ h5, h6,
 
 /* ─── Divi Builder bridge (remove when Divi Builder is retired) */
 .et-db #et-boc .et-l {
-  &, h1, h2, h3, h4, h5, h6, p, li, a { font-family: inherit; }
+  &,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  li,
+  a {
+    font-family: inherit;
+  }
 }
 
 /* Page Width Breakpoints - Astra Override */
 @media (min-width: 922px) {
-  .ast-container { max-width: 1440px; } /* Customizer container width + 40px padding */
+  .ast-container {
+    max-width: 1440px;
+  } /* Customizer container width + 40px padding */
 }
 
 /* Header */
 
 .site-header {
-
   background-color: var(--black);
   color: var(--white);
 
@@ -143,10 +165,10 @@ h5, h6,
                     padding: 10px;
                     display: flex;
                     flex: 1;
-                    transition: .3s;
+                    transition: 0.3s;
                     &:hover {
                       color: var(--white);
-                      transition: .3s;
+                      transition: 0.3s;
                     }
                   }
                   &:last-child {
@@ -157,7 +179,8 @@ h5, h6,
                         width: 22px;
                         height: 22px;
                         background-color: currentColor;
-                        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='21' r='1'/%3E%3Ccircle cx='20' cy='21' r='1'/%3E%3Cpath d='M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6'/%3E%3C/svg%3E") center / contain no-repeat;
+                        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='21' r='1'/%3E%3Ccircle cx='20' cy='21' r='1'/%3E%3Cpath d='M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6'/%3E%3C/svg%3E")
+                          center / contain no-repeat;
                       }
                     }
                   }
@@ -181,9 +204,11 @@ h5, h6,
         .ast-builder-grid-row {
           &.ast-grid-center-col-layout {
             display: grid;
-            grid-template-columns: auto 1fr;   // first column sizes to its content
+            grid-template-columns: auto 1fr; // first column sizes to its content
             grid-template-rows: auto auto;
-            > :first-child { grid-row: 1 / -1; }
+            > :first-child {
+              grid-row: 1 / -1;
+            }
           }
         }
         .site-header-section {
@@ -223,22 +248,52 @@ h5, h6,
     .ast-below-header-wrap {
       .ast-below-header-bar {
         width: 100%;
+        background-color: #000;
+        border-bottom: none;
         .site-header-section {
-          &.site-header-below-section-left {
-            display: none;
-          }
-          &.site-header-below-section-right {
-
+          .ast-builder-menu {
+            flex: 1;
+            .ast-main-header-bar-alignment {
+              margin: 0;
+              display: flex;
+              flex: 1;
+              .main-header-bar-navigation {
+                display: flex;
+                flex: 1;
+                .site-navigation {
+                  .main-navigation {
+                    display: flex;
+                    flex: 1;
+                    .main-header-menu {
+                      flex: 1;
+                      justify-content: center;
+                      li {
+                        &.menu-item-has-children {
+                          flex: 1;
+                          align-items: center;
+                          .menu-link {
+                            color: $gold;
+                            @include font(title, $fw-light, 20px, 20px);
+                          }
+                          .sub-menu {
+                            transition: 0.2sec;
+                          }
+                        }
+                        .menu-link {
+                          white-space: nowrap;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }
     }
   }
-  
-  #ast-mobile-header {
 
+  #ast-mobile-header {
   }
 }
-
-
-
