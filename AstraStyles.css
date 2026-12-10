@@ -70,6 +70,22 @@ button,
   } /* Customizer container width + 40px padding */
 }
 /* Header */
+.mosca-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #222222;
+  padding: 7px 0;
+}
+.mosca-notice strong {
+  color: #df9f12;
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 25px;
+  text-align: center;
+}
+
 .site-header {
   background-color: var(--black);
   color: var(--white);
@@ -84,14 +100,14 @@ button,
 .site-header #ast-desktop-header::before {
   width: 450px;
   height: 100%;
-  background: transparent url(https://dev-moscadesign.mystagingwebsite.com/wp-content/uploads/2026/08/HeaderBlockGoldGift3D.png) no-repeat 100% 100%;
-  background-size: auto 100%;
+  background: transparent url(https://dev-moscadesign.mystagingwebsite.com/wp-content/uploads/2026/08/HeaderBlockGoldGift3D.png) no-repeat 100% 48%;
+  background-size: auto 80%;
   z-index: -2;
-  left: calc(50% - 650px);
+  left: calc(50% - 660px);
 }
 @media (max-width: 1534px) {
   .site-header #ast-desktop-header::before {
-    left: 110px;
+    left: 60px;
   }
 }
 .site-header #ast-desktop-header::after {
@@ -99,9 +115,10 @@ button,
   height: 100%;
   background: transparent url(https://dev-moscadesign.mystagingwebsite.com/wp-content/uploads/2026/08/HeaderBlockSnowflakesStreetYellow.png) no-repeat 100% 100%;
   background-size: auto 100%;
-  z-index: -1;
+  z-index: -3;
   right: 0;
   top: 0;
+  opacity: 0.8;
 }
 .site-header #ast-desktop-header .ast-above-header-wrap,
 .site-header #ast-desktop-header .ast-main-header-wrap,
@@ -201,6 +218,9 @@ button,
   background: #dedede !important;
   border: none !important;
 }
+.site-header #ast-desktop-header .ast-main-header-wrap {
+  padding: 20px 0;
+}
 .site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar {
   background-color: transparent;
   width: 100%;
@@ -219,10 +239,23 @@ button,
   height: 120px;
 }
 .site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center {
-  justify-content: flex-start;
-  text-align: left;
+  justify-content: center;
+  text-align: center;
 }
-.site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center p strong {
+.site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center .ast-builder-layout-element {
+  width: 100%;
+}
+.site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center .ast-builder-layout-element .ast-header-html {
+  width: 100%;
+}
+.site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center .ast-builder-layout-element .ast-header-html .ast-builder-html-element {
+  position: relative;
+}
+.site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center .ast-builder-layout-element .ast-header-html .ast-builder-html-element p {
+  position: absolute;
+  left: 21%;
+}
+.site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-center .ast-builder-layout-element .ast-header-html .ast-builder-html-element p strong {
   font-family: var(--font-title);
   font-weight: 300;
   font-size: 30px;
@@ -237,8 +270,8 @@ button,
   display: none;
 }
 .site-header #ast-desktop-header .ast-main-header-wrap .ast-primary-header-bar .site-header-section.site-header-primary-section-right .ast-builder-social-element {
-  background-color: var(--color);
-  padding: 10px;
+  background-color: #df9f12;
+  padding: 7px;
   border-radius: 50%;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar {
@@ -325,6 +358,7 @@ button,
   flex-flow: wrap;
   justify-content: flex-start;
   border-radius: 0 0 4px 4px;
+  overflow: hidden;
   -webkit-box-shadow: 0px 0px 47px 0px rgba(0, 0, 0, 0.4);
   -moz-box-shadow: 0px 0px 47px 0px rgba(0, 0, 0, 0.4);
   box-shadow: 0px 0px 47px 0px rgba(0, 0, 0, 0.4);

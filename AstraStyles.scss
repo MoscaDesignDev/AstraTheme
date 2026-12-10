@@ -123,6 +123,19 @@ button,
 
 /* Header */
 
+.mosca-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $dark-grey;
+  padding: 7px 0;
+  strong {
+    color: $gold;
+    @include font(title, $fw-regular, 17px, 25px);
+    text-align: center;
+  }
+}
+
 .site-header {
   background-color: var(--black);
   color: var(--white);
@@ -140,22 +153,23 @@ button,
       &::before {
         width: 450px;
         height: 100%;
-        background: transparent url(https://dev-moscadesign.mystagingwebsite.com/wp-content/uploads/2026/08/HeaderBlockGoldGift3D.png) no-repeat 100% 100%;
-        background-size: auto 100%;
+        background: transparent url(https://dev-moscadesign.mystagingwebsite.com/wp-content/uploads/2026/08/HeaderBlockGoldGift3D.png) no-repeat 100% 48%;
+        background-size: auto 80%;
         z-index: -2;
-        left: calc(50% - 650px);
+        left: calc(50% - 660px);
         @media (max-width: 1534px) {
-          left: 110px;
-        } 
+          left: 60px;
+        }
       }
       &::after {
         width: 100%;
         height: 100%;
         background: transparent url(https://dev-moscadesign.mystagingwebsite.com/wp-content/uploads/2026/08/HeaderBlockSnowflakesStreetYellow.png) no-repeat 100% 100%;
         background-size: auto 100%;
-        z-index: -1;
+        z-index: -3;
         right: 0;
         top: 0;
+        opacity: .8;
       }
     .ast-above-header-wrap,
     .ast-main-header-wrap,
@@ -297,6 +311,7 @@ button,
       }
     }
     .ast-main-header-wrap {
+      padding: 20px 0;
       .ast-primary-header-bar {
         background-color: transparent;
         width: 100%;
@@ -321,12 +336,23 @@ button,
             }
           }
           &.site-header-primary-section-center {
-            justify-content: flex-start;
-            text-align: left;
-            p {
-              strong {
-                @include font(title, $fw-light, 30px, 35px);
-                color: var(--gold);
+            justify-content: center;
+            text-align: center;
+            .ast-builder-layout-element {
+              width: 100%;
+              .ast-header-html {
+                width: 100%;
+                .ast-builder-html-element {
+                  position: relative;
+                  p {
+                    position: absolute;
+                    left: 21%;
+                    strong {
+                      @include font(title, $fw-light, 30px, 35px);
+                      color: var(--gold);
+                    }
+                  }
+                }
               }
             }
           }
@@ -337,8 +363,8 @@ button,
               display: none;
             }
             .ast-builder-social-element {
-              background-color: var(--color);
-              padding: 10px;
+              background-color: $gold;
+              padding: 7px;
               border-radius: 50%;
             }
           }
@@ -445,6 +471,7 @@ button,
                               flex-flow: wrap;
                               justify-content: flex-start;
                               border-radius: 0 0 4px 4px;
+                              overflow: hidden;
                               -webkit-box-shadow: 0px 0px 47px 0px rgba(0, 0, 0, 0.4);
                               -moz-box-shadow: 0px 0px 47px 0px rgba(0, 0, 0, 0.4);
                               box-shadow: 0px 0px 47px 0px rgba(0, 0, 0, 0.4);
