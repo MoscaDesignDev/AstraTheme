@@ -14,6 +14,7 @@ $fw-medium: 500;
 $fw-bold: 700;
 
 $gold: #df9f12;
+$sepia: #9b8a6c;
 $black: #000000;
 $dark-grey: #222222;
 $dark-blue: #0f095f;
@@ -27,6 +28,7 @@ $white: #dddddd;
   --black: #{$black};
   --dark-blue: #{$dark-blue};
   --white: #{$white};
+  --sepia: #{$sepia};
 }
 
 $fonts: (
@@ -550,5 +552,184 @@ button,
   }
 
   #ast-mobile-header {
+  }
+}
+
+
+/* Footer */
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  .ast-builder-grid-row-container-inner {
+    width: 100%;
+  }
+  @media (min-width: 922px) {
+    .ast-builder-grid-row {
+      max-width: 1440px !important;
+    }
+  }
+  .site-above-footer-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba($dark-grey, .9);
+    .ctct-form-description {
+      p {
+        color: rgba($white, .8);
+        @include font(title, $fw-light, 19px, 20px);
+        margin-bottom: 10px;
+        text-align: center;
+        border-bottom: 1px solid rgb($white, .2);
+        padding-bottom: 20px;
+      }
+    }
+    .ctct-form {
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      flex-direction: row;
+      flex-wrap: wrap;
+      .ctct-form-field {
+        display: flex;
+        margin: 0;
+        &:first-of-type {
+          margin-right: 10px;
+          label {
+            display: none;
+          }
+        }
+        input {
+          width: 250px;
+          border: none;
+          color: rgba($white, .69);
+          &[type="email"] {
+            background-color: rgba($sepia, .39);
+            &::placeholder {
+              color: rgba($white, .69);
+            }
+          }
+          &[type="submit"] {
+            background-color: rgba($black, .44);
+            color: rgba($white, .69);
+            font-weight: 400;
+            height: 100%;
+          }
+        }
+      }
+    }
+    .ctct-disclosure {
+      text-align: center;
+    }
+  }
+  .site-primary-footer-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    background-color: rgba($dark-grey, .95);
+    border-top: 1px solid rgba($black, .42) !important;
+    padding: 20px 0;
+    .ast-builder-footer-grid-columns {
+      grid-column-gap: 20px;
+      .footer-nav {
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        flex-direction: column;
+        h3 {
+          color: rgba($white, .8);
+          @include font(title, $fw-light, 19px, 20px);
+          margin-bottom: 10px;
+          text-align: center;
+          border-bottom: 1px solid rgb($white, .2);
+          padding-bottom: 20px;
+        }
+        ul {
+          list-style: none;
+          display: flex;
+          align-items: flex-start;
+          justify-content: flex-start;
+          flex-direction: row;
+          flex-wrap: wrap;
+          margin: 0;
+          li {
+            display: flex;
+            width: 50%;
+            a {
+              display: flex;
+              justify-content: flex-start;
+              flex: 1;
+              align-items: center;
+              text-align: left;
+              flex-direction: row;
+              color: $sepia;
+              @include font(title, $fw-light, 14px, 14px);
+              padding: 10px 15px;
+              transition: color 0.6s ease;
+              img {
+                display: flex;
+                width: 12px;
+                margin-right: 10px;
+                filter: brightness(.45) sepia(01) drop-shadow(0 0px 12px rgba(0, 0, 0, 0.5));
+                transition: all 0.6s ease;
+              }
+              &:hover {
+                color: $white;
+                img {
+                  filter: none;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .site-below-footer-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba($dark-grey, 1);
+    border-top: 1px solid rgba($black, .5) !important;
+    .site-footer-below-section-1 {
+      .footer-social-item {
+        margin-left: 10px;
+        margin-right: 10px;
+        svg {
+          fill: $sepia;
+          width: 20px;
+          height: 20px;
+          transition: fill 0.6s ease;
+        }
+        &:hover {
+          svg {
+            fill: $white;
+          }
+        }
+      }
+    }
+    .site-footer-below-section-2 {
+      .wp-block-image {
+        display: flex;
+        justify-content: center;
+        padding: 10px 0;
+        img {
+          height: 70px;
+          width: auto;
+          filter: brightness(.45) sepia(01) drop-shadow(0 0px 12px rgba(0, 0, 0, 0.5));
+        }
+      }
+    }
+    .site-footer-below-section-3 {
+      .ast-footer-copyright {
+        p {
+          @include font(title, $fw-light, 15px, 15px);
+          color: $sepia;
+        }
+      }
+    }
   }
 }
