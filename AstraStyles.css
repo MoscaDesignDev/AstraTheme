@@ -68,8 +68,9 @@ button,
 @media (min-width: 922px) {
   .ast-container {
     max-width: 1440px;
-  } /* Customizer container width + 40px padding */
+  }
 }
+
 /* Header */
 .mosca-notice {
   display: flex;
@@ -450,6 +451,7 @@ button,
   flex-wrap: wrap;
 }
 .site-footer .site-above-footer-wrap .ctct-form .ctct-form-field {
+  position: relative;
   display: flex;
   margin: 0;
 }
@@ -459,26 +461,72 @@ button,
 .site-footer .site-above-footer-wrap .ctct-form .ctct-form-field:first-of-type label {
   display: none;
 }
+.site-footer .site-above-footer-wrap .ctct-form .ctct-form-field.ctct-form-field-submit::before {
+  content: "";
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  width: 15px;
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  background: url("/wp-content/uploads/2026/12/paper-plane-solid-full-white.png") center/contain no-repeat;
+  opacity: 0.7;
+  pointer-events: none;
+  transition: all 0.6s ease;
+}
+.site-footer .site-above-footer-wrap .ctct-form .ctct-form-field.ctct-form-field-submit:hover input[type=submit] {
+  background-color: rgba(0, 0, 0, 0.65);
+  color: rgba(221, 221, 221, 0.9);
+}
+.site-footer .site-above-footer-wrap .ctct-form .ctct-form-field.ctct-form-field-submit:hover::before {
+  opacity: 0.9;
+}
 .site-footer .site-above-footer-wrap .ctct-form .ctct-form-field input {
   width: 250px;
   border: none;
-  color: rgba(221, 221, 221, 0.69);
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 23px;
+  letter-spacing: 0.5px;
 }
 .site-footer .site-above-footer-wrap .ctct-form .ctct-form-field input[type=email] {
   background-color: rgba(155, 138, 108, 0.39);
+  color: rgba(221, 221, 221, 0.69);
+  font-weight: 400;
+  height: 100%;
+  transition: all 0.6s ease;
 }
 .site-footer .site-above-footer-wrap .ctct-form .ctct-form-field input[type=email]::placeholder {
   color: rgba(221, 221, 221, 0.69);
+}
+.site-footer .site-above-footer-wrap .ctct-form .ctct-form-field input[type=email]:focus {
+  background-color: #dddddd;
+  color: #222222;
+}
+.site-footer .site-above-footer-wrap .ctct-form .ctct-form-field input[type=email]:focus::placeholder {
+  color: #222222;
 }
 .site-footer .site-above-footer-wrap .ctct-form .ctct-form-field input[type=submit] {
   background-color: rgba(0, 0, 0, 0.44);
   color: rgba(221, 221, 221, 0.69);
   font-weight: 400;
   height: 100%;
+  transition: all 0.6s ease;
 }
-.site-footer .site-above-footer-wrap .ctct-disclosure {
+.site-footer .site-above-footer-wrap .ctct-disclosure hr {
+  display: none;
+}
+.site-footer .site-above-footer-wrap .ctct-disclosure small {
   color: rgba(221, 221, 221, 0.7);
   text-align: center;
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.5px;
 }
 .site-footer .site-primary-footer-wrap {
   display: flex;
@@ -534,7 +582,7 @@ button,
   font-weight: 300;
   font-size: 14px;
   line-height: 14px;
-  letter-spacing: 0.75px;
+  letter-spacing: 0.5px;
   padding: 10px 15px;
   transition: color 0.6s ease;
 }
@@ -587,6 +635,24 @@ button,
   font-size: 15px;
   line-height: 15px;
   color: #9b8a6c;
+}
+
+.ast-scroll-top-icon {
+  background-color: #9b8a6c !important;
+  font-size: unset !important;
+  bottom: 43px !important;
+  width: 3em !important;
+  height: 3em !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(34, 34, 34, 0.12) !important;
+  opacity: 0.7 !important;
+  transition: all 0.6s ease;
+}
+.ast-scroll-top-icon:hover {
+  opacity: 1 !important;
 }
 
 /*# sourceMappingURL=AstraStyles.css.map */

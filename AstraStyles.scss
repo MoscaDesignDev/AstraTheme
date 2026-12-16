@@ -41,11 +41,9 @@ $bp: (
   xxl: 1600px,
   xl: 1440px,
   lg: 1200px,
-  tab: 921px,
-  // Astra tablet
+  tab: 921px, // Astra tablet
   md: 768px,
-  mob: 544px,
-  // Astra mobile
+  mob: 544px, // Astra mobile
   sm: 375px,
 );
 
@@ -56,10 +54,16 @@ $bp: (
   line-height: $lh;
 }
 
-@mixin bp($key) {
-  @media (max-width: map-get($bp, $key)) {
-    @content;
-  }
+@function bp-val($key) {
+  @return if(map.has-key($bp, $key), map.get($bp, $key), $key);
+}
+
+@mixin bp($key) {          // max-width: at or below
+  @media (max-width: bp-val($key)) { @content; }
+}
+
+@mixin bp-up($key) {       // min-width: above
+  @media (min-width: bp-val($key) + 1) { @content; }
 }
 
 /* ─── Base ────────────────────────────────────────────────── */
@@ -117,10 +121,10 @@ button,
 }
 
 /* Page Width Breakpoints - Astra Override */
-@media (min-width: 922px) {
-  .ast-container {
-    max-width: 1440px;
-  } /* Customizer container width + 40px padding */
+.ast-container { 
+  @include bp-up(tab) { 
+    max-width: 1440px; 
+  } 
 }
 
 /* Header */
@@ -159,9 +163,9 @@ button,
         background-size: auto 80%;
         z-index: -2;
         left: calc(50% - 660px);
-        @media (max-width: 1534px) {
-          left: 60px;
-        }
+      @include bp(1534px) { 
+        left: 60px; 
+      }
       }
       &::after {
         width: 100%;
@@ -542,10 +546,10 @@ button,
   .ast-builder-grid-row-container-inner {
     width: 100%;
   }
-  @media (min-width: 922px) {
-    .ast-builder-grid-row {
-      max-width: 1440px !important;
-    }
+  .ast-builder-grid-row { 
+    @include bp-up(tab) { 
+      max-width: 1440px !important; 
+    } 
   }
   .site-above-footer-wrap {
     display: flex;
@@ -569,6 +573,7 @@ button,
       flex-direction: row;
       flex-wrap: wrap;
       .ctct-form-field {
+        position: relative;
         display: flex;
         margin: 0;
         &:first-of-type {
@@ -577,14 +582,54 @@ button,
             display: none;
           }
         }
+        &.ctct-form-field-submit {
+          &::before {
+            content: "";
+            position: absolute;
+            right: 11px;
+            top: 50%;
+            width: 15px;
+            aspect-ratio: 1;
+            transform: translateY(-50%);
+            background: url("/wp-content/uploads/2026/12/paper-plane-solid-full-white.png") center / contain no-repeat;
+            opacity: .7;
+            pointer-events: none;
+            transition: all 0.6s ease;
+          }
+          &:hover {
+            input {
+              &[type="submit"] {
+                background-color: rgba($black, .65);
+                color: rgba($white, .9);
+              }
+            }
+            &::before {
+              opacity: .9;
+            }
+          }
+        }
         input {
           width: 250px;
           border: none;
-          color: rgba($white, .69);
+          border-radius: 4px;
+          padding: 10px 20px;
+          @include font(ui, $fw-regular, 15px, 23px);
+          letter-spacing: .5px;
           &[type="email"] {
             background-color: rgba($sepia, .39);
+            color: rgba($white, .69);
+            font-weight: 400;
+            height: 100%;
+            transition: all 0.6s ease;
             &::placeholder {
               color: rgba($white, .69);
+            }
+            &:focus {
+              background-color: $white;
+              color: $dark-grey;
+              &::placeholder {
+                color: $dark-grey;
+              }
             }
           }
           &[type="submit"] {
@@ -592,13 +637,21 @@ button,
             color: rgba($white, .69);
             font-weight: 400;
             height: 100%;
+            transition: all 0.6s ease;
           }
         }
       }
     }
     .ctct-disclosure {
-      color: rgba($white, .7);
-      text-align: center;
+      hr {
+        display: none;
+      }
+      small {
+        color: rgba($white, .7);
+        text-align: center;
+        @include font(ui, $fw-regular, 11px, 16px);
+        letter-spacing: .5px;
+      }
     }
   }
   .site-primary-footer-wrap {
@@ -644,7 +697,7 @@ button,
               flex-direction: row;
               color: rgba($white, .7);
               @include font(ui, $fw-light, 14px, 14px);
-              letter-spacing: .75px;
+              letter-spacing: .5px;
               padding: 10px 15px;
               transition: color 0.6s ease;
               img {
@@ -711,3 +764,25 @@ button,
     }
   }
 }
+
+.ast-scroll-top-icon {
+  background-color: $sepia !important;
+  font-size: unset !important;
+  bottom: 43px !important;
+  width: 3em !important;
+  height: 3em !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba($dark-grey, .12) !important;
+  opacity: .7 !important;
+  transition: all 0.6s ease;
+  &:hover {
+    opacity: 1 !important;
+  }
+}
+
+
+
+
