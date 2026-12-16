@@ -224,30 +224,6 @@ button,
                   &:first-child {
                     a {
                       &::before {
-                        background: transparent url("/wp-content/uploads/2026/12/phone-solid-full-gold.png") center / 100% auto no-repeat;
-                      }
-                      &:hover {
-                        &::before {
-                          background: transparent url("/wp-content/uploads/2026/12/phone-solid-full-white.png") center / 100% auto no-repeat;
-                        }
-                      }
-                    }
-                  }
-                  &:nth-child(2) {
-                    a {
-                      &::before {
-                        background: transparent url("/wp-content/uploads/2026/12/envelope-solid-full-gold.png") center / 100% auto no-repeat;
-                      }
-                      &:hover {
-                        &::before {
-                          background: transparent url("/wp-content/uploads/2026/12/envelope-solid-full-white.png") center / 100% auto no-repeat;
-                        }
-                      }
-                    }
-                  }
-                  &:nth-child(3) {
-                    a {
-                      &::before {
                         background: transparent url("/wp-content/uploads/2026/12/pen-to-square-solid-full-gold.png") center / 100% auto no-repeat;
                       }
                       &:hover {
@@ -257,7 +233,7 @@ button,
                       }
                     }
                   }
-                  &:nth-child(4) {
+                  &:nth-child(2) {
                     a {
                       &::before {
                         background: transparent url("/wp-content/uploads/2026/12/user-solid-full-gold.png") center / 100% auto no-repeat;
@@ -575,14 +551,14 @@ button,
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba($dark-grey, .9);
+    background-color: rgba($dark-grey, .93);
     .ctct-form-description {
       p {
-        color: rgba($white, .8);
+        color: $sepia;
         @include font(title, $fw-light, 19px, 20px);
         margin-bottom: 10px;
         text-align: center;
-        border-bottom: 1px solid rgb($white, .2);
+        border-bottom: 1px solid rgb($sepia, .4);
         padding-bottom: 20px;
       }
     }
@@ -621,6 +597,7 @@ button,
       }
     }
     .ctct-disclosure {
+      color: rgba($white, .7);
       text-align: center;
     }
   }
@@ -629,7 +606,7 @@ button,
     align-items: center;
     justify-content: center;
     flex-direction: row;
-    background-color: rgba($dark-grey, .95);
+    background-color: rgba($dark-grey, .97);
     border-top: 1px solid rgba($black, .42) !important;
     padding: 20px 0;
     .ast-builder-footer-grid-columns {
@@ -640,11 +617,11 @@ button,
         justify-content: center;
         flex-direction: column;
         h3 {
-          color: rgba($white, .8);
+          color: $sepia;
           @include font(title, $fw-light, 19px, 20px);
           margin-bottom: 10px;
           text-align: center;
-          border-bottom: 1px solid rgb($white, .2);
+          border-bottom: 1px solid rgb($sepia, .4);
           padding-bottom: 20px;
         }
         ul {
@@ -665,15 +642,16 @@ button,
               align-items: center;
               text-align: left;
               flex-direction: row;
-              color: $sepia;
-              @include font(title, $fw-light, 14px, 14px);
+              color: rgba($white, .7);
+              @include font(ui, $fw-light, 14px, 14px);
+              letter-spacing: .75px;
               padding: 10px 15px;
               transition: color 0.6s ease;
               img {
                 display: flex;
-                width: 12px;
-                margin-right: 10px;
-                filter: brightness(.45) sepia(01) drop-shadow(0 0px 12px rgba(0, 0, 0, 0.5));
+                width: 14px;
+                margin-right: 8px;
+                filter: brightness(.7) drop-shadow(0 0px 12px rgba(0, 0, 0, 0.5));
                 transition: all 0.6s ease;
               }
               &:hover {
