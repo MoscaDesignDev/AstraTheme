@@ -306,13 +306,29 @@ button,
   width: 100%;
   justify-content: center;
   padding: 15px 0 19px 0;
-  transition: color 0.6s ease;
+  transition: 0.35s ease;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children .menu-link .dropdown-menu-toggle {
-  transition: transform 0.2s ease;
+  display: none;
+}
+@media (max-width: 1440px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children .menu-link {
+    font-family: var(--font-title);
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 17px;
+  }
+}
+@media (max-width: 1200px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children .menu-link {
+    font-family: var(--font-title);
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 17px;
+  }
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children .sub-menu {
-  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+  transition: opacity 0.35s ease, transform 0.75s ease, visibility 0.35s;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:hover .menu-link, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:focus-within .menu-link {
   color: #dddddd;
@@ -332,6 +348,63 @@ button,
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(n+5):nth-child(-n+7) > .sub-menu li:not(:nth-child(5n)) .menu-link {
   border-right: 1px solid #000000;
 }
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(6) .sub-menu li .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(7) .sub-menu li .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(8) .sub-menu li .menu-link .astra-mm-icon-label img {
+  height: 20px;
+  margin-bottom: 3px;
+  opacity: 0.9;
+  filter: grayscale(0.7) brightness(1.2);
+}
+@media (max-width: 1440px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(6) .sub-menu li .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(7) .sub-menu li .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(8) .sub-menu li .menu-link .astra-mm-icon-label img {
+    height: 17px;
+  }
+}
+@media (max-width: 1200px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(6) .sub-menu li .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(7) .sub-menu li .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(8) .sub-menu li .menu-link .astra-mm-icon-label img {
+    height: 15px;
+  }
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(6) .sub-menu li .menu-link:hover .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(7) .sub-menu li .menu-link:hover .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(8) .sub-menu li .menu-link:hover .astra-mm-icon-label img {
+  filter: grayscale(1) brightness(1.35);
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:first-child .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(2) .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(4) .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img {
+  height: 20px;
+  margin-bottom: 3px;
+  opacity: 0.9;
+  filter: grayscale(0.7) brightness(1.2);
+}
+@media (max-width: 1440px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:first-child .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(2) .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(4) .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img {
+    height: 17px;
+  }
+}
+@media (max-width: 1200px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:first-child .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(2) .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(4) .sub-menu li:nth-last-child(-n+2) .menu-link .astra-mm-icon-label img {
+    height: 15px;
+  }
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:first-child .sub-menu li:nth-last-child(-n+2) .menu-link:hover .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(2) .sub-menu li:nth-last-child(-n+2) .menu-link:hover .astra-mm-icon-label img, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(4) .sub-menu li:nth-last-child(-n+2) .menu-link:hover .astra-mm-icon-label img {
+  filter: grayscale(1) brightness(1.35);
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(5) .sub-menu li:last-child .menu-link .astra-mm-icon-label img {
+  height: 20px;
+  margin-bottom: 3px;
+  opacity: 0.9;
+  filter: grayscale(0.7) brightness(1.2);
+}
+@media (max-width: 1440px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(5) .sub-menu li:last-child .menu-link .astra-mm-icon-label img {
+    height: 17px;
+  }
+}
+@media (max-width: 1200px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(5) .sub-menu li:last-child .menu-link .astra-mm-icon-label img {
+    height: 15px;
+  }
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(5) .sub-menu li:last-child .menu-link:hover .astra-mm-icon-label img {
+  filter: grayscale(1) brightness(1.35);
+}
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item.menu-item-has-children:nth-child(8) > .sub-menu li {
   flex: 0 0 16.6666666667%;
 }
@@ -340,6 +413,7 @@ button,
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .menu-link {
   white-space: nowrap;
+  transition: 0.75s ease;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu {
   border: none;
@@ -368,7 +442,7 @@ button,
   color: #df9f12 !important;
   border-bottom: 1px solid #000000;
 }
-.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link::after {
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link::before, .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -379,16 +453,25 @@ button,
   top: 0;
   right: 0;
   bottom: 0;
-  background: transparent none;
-  transition: background 0.6s ease;
+  background: radial-gradient(circle, rgb(from var(--sepia) r g b/0.06) 0%, rgb(from var(--sepia) r g b/0) 90%);
+  transition: 0.35s ease;
   pointer-events: none;
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link::before {
+  background: radial-gradient(circle, rgb(from var(--sepia) r g b/0.06) 0%, rgb(from var(--sepia) r g b/0) 90%);
+  opacity: 1;
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link::after {
+  background: radial-gradient(circle, rgb(from var(--dark-blue) r g b/0.4) 0%, rgb(from var(--dark-blue) r g b/0) 90%);
+  opacity: 0;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link .astra-mm-icon-label {
   margin: 0;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link .astra-mm-icon-label img {
-  width: 80px;
-  height: auto;
+  width: auto;
+  height: 80px;
+  margin: 7px 0 5px 0;
   border-radius: 4px;
   overflow: hidden;
   transition: filter 0.6s ease;
@@ -402,14 +485,42 @@ button,
   line-height: 18px;
   transition: color 0.6s ease;
 }
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link .menu-text .amp {
+  font-family: var(--font-title);
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 12px;
+  display: block;
+  padding-top: 2px;
+  opacity: 0.8;
+}
+.site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link:hover::before {
+  background: radial-gradient(circle, rgb(from var(--sepia) r g b/0.06) 0%, rgb(from var(--sepia) r g b/0) 90%);
+  opacity: 0;
+}
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link:hover::after {
   background: radial-gradient(circle, rgb(from var(--dark-blue) r g b/0.4) 0%, rgb(from var(--dark-blue) r g b/0) 90%);
+  opacity: 1;
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link:hover .astra-mm-icon-label img {
   filter: sepia(1) saturate(2.5) hue-rotate(5deg) brightness(1.05);
 }
 .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link:hover .menu-text {
   color: #dddddd !important;
+}
+@media (max-width: 1440px) {
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link {
+    padding: 10px 8px;
+  }
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link .astra-mm-icon-label img {
+    height: 70px;
+  }
+  .site-header #ast-desktop-header .ast-below-header-wrap .ast-below-header-bar .site-below-header-wrap .site-header-section .ast-builder-menu .ast-main-header-bar-alignment .main-header-bar-navigation .site-navigation .main-navigation .main-header-menu li.menu-item .sub-menu li .menu-link .menu-text {
+    font-family: var(--font-title);
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 17px;
+  }
 }
 /* Footer */
 .site-footer {
